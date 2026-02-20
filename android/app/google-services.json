@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "821154421769",
+    "project_id": "safetalk-9db08",
+    "storage_bucket": "safetalk-9db08.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:821154421769:android:07894d83f8a5fafb562cd8",
+        "android_client_info": {
+          "package_name": "com.safetalk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOCuh7ROaL1u7sPFcCkJ6oNrVVcD0c0Wg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
